@@ -1,4 +1,10 @@
-<h3 align="center">Projects</h3>
+# Mod Organizer
+
+| Project | Summary | Links |
+|---------|---------|-------|
+| [![Root Builder](https://kezyma.github.io/img/thumb/root-builder.png)](https://kezyma.github.io/#/rootbuilder) | Root Builder is a Mod Organizer 2 plugin that allows you to manage files in the base game folder through Mod Organizer, leaving your game folder in pristine, vanilla condition! | [Download](https://github.com/Kezyma/ModOrganizer-Plugins/releases/tag/rootbuilder)  [Documentation](https://kezyma.github.io/#/rootbuilder) |
+| [![Profile Sync](https://kezyma.github.io/img/thumb/profile-sync.png)](https://kezyma.github.io/#/profilesync) | Profile Sync is a plugin for Mod Organizer 2, it allows you to maintain the same mod order (while keeping the enabled/disabled state) across multiple profiles. | [Download](https://github.com/Kezyma/ModOrganizer-Plugins/releases/tag/profilesync)  [Documentation](https://kezyma.github.io/#/profilesync) |
+| [![OpenMW Player](https://kezyma.github.io/img/thumb/openmw-player.png)](https://kezyma.github.io/#/openmwplayer) | A plugin for Mod Organizer 2 that automatically exports your mod list, enabled plugins, and grass mods to OpenMW whenever you run the game through Mod Organizer. | [Download](https://github.com/Kezyma/ModOrganizer-Plugins/releases/tag/openmwplayer)  [Documentation](https://kezyma.github.io/#/openmwplayer) |
 <p align="center">
   <a href="https://kezyma.github.io/#/rootbuilder"><img src="https://kezyma.github.io/img/thumb/root-builder.png" alt="Root Builder" width="230" /></a>
   <a href="https://kezyma.github.io/#/pluginfinder"><img src="https://kezyma.github.io/img/thumb/plugin-finder.png" alt="Plugin Finder" width="230" /></a>
